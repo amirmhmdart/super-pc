@@ -1,0 +1,56 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>SuperPC</AssemblyName>
+    <RootNamespace>SuperPC</RootNamespace>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <StartupObject>SuperPC.Program</StartupObject>
+    <Version>1.4.0</Version>
+    <FileVersion>1.4.0.0</FileVersion>
+    <Product>Super PC</Product>
+    <Company>Amir Mohamed</Company>
+    <Copyright>Copyright (c) 2026 Amir Mohamed. MIT License.</Copyright>
+    <Description>Super PC - a free, private PC cleaner</Description>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <DebugType>embedded</DebugType>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ApplicationDefinition Remove="App.xaml" />
+    <Page Include="App.xaml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\*.png" />
+    <Resource Include="Assets\*.jpg" />
+    <Resource Include="Assets\app.ico" />
+    <EmbeddedResource Include="Assets\ar.txt" LogicalName="SuperPC.ar.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Management" />
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System.IO.Compression" />
+    <!-- Windows.UI.Composition draws the rounded glass. These ship with Windows and are only read at build time. -->
+    <Reference Include="Windows.UI"><HintPath>$(WINDIR)\System32\WinMetadata\Windows.UI.winmd</HintPath><Private>false</Private></Reference>
+    <Reference Include="Windows.Foundation"><HintPath>$(WINDIR)\System32\WinMetadata\Windows.Foundation.winmd</HintPath><Private>false</Private></Reference>
+    <Reference Include="System.Runtime.WindowsRuntime"><HintPath>$(WINDIR)\Microsoft.NET\Framework64\v4.0.30319\System.Runtime.WindowsRuntime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors"><HintPath>$(WINDIR)\Microsoft.NET\Framework64\v4.0.30319\System.Numerics.Vectors.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+
+</Project>
