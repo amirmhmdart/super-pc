@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="src/Assets/logo_a.png" width="120" alt="Super PC">
+  <a href="https://github.com/amirmhmdart/super-pc/releases/latest"><img src="docs/cover-ar.jpg" width="100%" alt="Super PC على ويندوز"></a>
 </p>
 
 <h1 align="center">Super PC</h1>
@@ -17,10 +17,6 @@
   <img src="https://img.shields.io/badge/languages-English%20%2B%20العربية-EC4899" alt="الإنجليزية والعربية">
   <img src="https://img.shields.io/badge/price-free-10B981" alt="مجاني">
   <img src="https://img.shields.io/badge/license-MIT-F59E0B" alt="MIT">
-</p>
-
-<p align="center">
-  <a href="https://github.com/amirmhmdart/super-pc/releases/latest"><img src="docs/cover-ar.jpg" width="960" alt="Super PC على ويندوز"></a>
 </p>
 
 <div dir="rtl">
